@@ -1,0 +1,30 @@
+LS2K0300 Mini pinout diagram
+
+
+                                                ┏━━━━┓
+                                          ┌─────┃    ┃─────┐
+                      UART2_TX | GP44 | 01│●    ┗━━━━┛    ●│40 | VBUS
+                      UART2_RX | GP45 | 02│● ╭─╮          ●│39 | 5V
+                                 GND  | 03│■ │■│╌ RESET   ■│38 | GND
+                      I2C3_SDA | GP55 | 04│● ╰─╯          ●│37 | 3V3_EN
+                      I2C3_SCL | GP54 | 05│●              ●│36 | 3V3(OUT)
+                      UART1_TX | GP43 | 06│●              ●│35 | ADC_VREF
+                      UART1_RX | GP42 | 07│●              ●│34 | ADC_IN3
+                                 GND  | 08│■              ■│33 | GND
+                      I2C2_SDA | GP53 | 09│●   ┌────────┐ ●│32 | ADC_IN7
+                      I2C2_SCL | GP52 | 10│●   │LOONGSON│ ●│31 | ADC_IN2
+                      UART3_TX | GP46 | 11│●   │ 2K0300 │ ●│30 | SYS_RST
+                      UART3_RX | GP47 | 12│●   │  Mini  │ ●│29 | GP90
+                                 GND  | 13│■ ⏄ └────────┘ ■│28 | GND
+                      I2C1_SDA | GP51 | 14│● ┆            ●│27 | GP64     | UART0_Dcd | PWM[0]   | SPI2_CLK
+                      I2C1_SCL | GP50 | 15│● └╌LED (GP18) ●│26 | GP65     | UART0_RI  | PWM[1]   | SPI2_MISO
+SPI2_CSn | PWM[3]   | UART1_CTS| GP67 | 16│●              ●│25 | GP61     | UART0_CTS | I2C0_SDA | SPI1_MISO
+SPI2_MOSI| PWM[2]   | UART1_RTS| GP66 | 17│●              ●│24 | GP60     | UART0_RTS | I2C0_SCL | SPI1_CLK
+                                 GND  | 18│■              ■│23 | GND
+                      I2C0_SDA | GP49 | 19│●     DEBUG    ●│22 | GP63     | UART0_DTR | I2C1_SDA | SPI1_CSn
+                      I2C0_SCL | GP48 | 20│●     ● ■ ●    ●│21 | GP62     | UART0_DSR | I2C1_SCL | SPI1_MOSI
+                                          └────────────────┘
+                                                 ┆ ┆ ┆
+                                                 ┆ ┆ └╌ GP82 | I2C2_SCL
+                                                 ┆ └╌╌╌ GND
+                                                 └╌╌╌╌╌ GP83 | I2C2_SDA
