@@ -13,3 +13,9 @@ LS2K0300 先锋派 MINI 是基于 L2K0300 芯片的单板单芯片方案, 运行
     - 接口兼容性：板卡尺寸及接口定义兼容树莓派 PCIO 2 标准，可复用树莓派生态的外设（如 GPIO 扩展板、传感器模块）。
 - 引脚功能：提供丰富的 GPIO、UART、SPI、I2C、PWM、ADC 等接口，支持外设扩展。
 - 调试接口：支持串口和 JTAG 调试口。
+
+## Fritzing 元件
+
+1. 请下载文件 [Fritzing/bins/loongson_2k0300_mini_1.fzpz](https://github.com/yetist/ls2k0300mini/blob/main/Fritzing/bins/loongson_2k0300_mini_1.fzpz) 到本地。
+
+2. 打开 `Fritzing` 软件，在右侧的`元件`窗口，选择合适的标签页（如MINE表示My Parts)，在空白处右键单击，并在弹出菜单中选择 `导入...`, 在文件选择对话框中选中刚下载的 `loongson2k0300_mini1.fzpz` 文件即可。
