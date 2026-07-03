@@ -120,7 +120,7 @@
        font-size="49"
        font-family="'Droid Sans'"
        text-anchor="middle"
-       fill="#555555">GP82</text>
+       fill="#555555">GP83</text>
     <text
        x="267.40198"
        y="79.291092"
@@ -425,10 +425,10 @@
        font-size="49"
        y="174.52138"
        x="703.00836"
-       id="text236"
+       id="text-236"
        font-family="'Droid Sans'"
        text-anchor="middle"
-       fill="#555555">GP83</text>
+       fill="#555555">GP82</text>
     <text
        x="639.10187"
        y="79.649208"
